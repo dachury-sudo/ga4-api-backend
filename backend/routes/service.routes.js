@@ -1,0 +1,11 @@
+const express = require('express');
+const router = express.Router();
+const ServiceController = require('../controllers/service.controller');
+
+router.get('/', ServiceController.getAll);        
+router.get('/:id', ServiceController.getById);    
+router.post('/', ServiceController.create);      
+router.put('/:id', ServiceController.update);     
+router.delete('/:id', ServiceController.delete);  
+
+module.exports = router;
